@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+    <h2>Student Registration</h2>
+    <form>
+		<label>Select Your Course:</label>
+		<select>
+			<option>--Select Department--</option>
+			<option th:each="dept:${dept}"
+			th:value="${dept.id}"
+			th:text="${dept.dept}"
+			></option>
+		</select>
+		<br><br>
+		<button type="submit">Submit Now</button>	
+	</form>
+	</body>
+</html>
